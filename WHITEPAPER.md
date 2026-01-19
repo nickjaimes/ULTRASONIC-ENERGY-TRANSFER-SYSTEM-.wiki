@@ -2,7 +2,7 @@ Acoustic Wireless Power Transfer: A Comprehensive Technical Whitepaper
 
 Document: AWE-TWP-2024-001
 Version: 1.0
-Date: November 5, 2024
+Date: January 2026
 Authors: Advanced Wireless Energy Research Consortium
 Confidentiality: Public Distribution
 
